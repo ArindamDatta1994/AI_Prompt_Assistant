@@ -1,0 +1,12 @@
+{
+  "summary": "The team discussed the upcoming product launch next month, emphasizing the need to finalize the marketing strategy by Friday with Arindam drafting the plan. A follow\u2011up meeting is to be scheduled early next week. The development team must finish pending feature updates by the end of the week, after which QA testing will commence. Rahul is tasked with creating demo slides for a client demo, and the quarterly budget report requires management review and approval. All documentation should be updated and stored in the central repository.",
+  "action_items": [
+    "Arindam prepares and shares the initial draft of the marketing plan by Friday.",
+    "Schedule a follow\u2011up meeting early next week to review progress.",
+    "Development team completes pending feature updates by the end of this week.",
+    "Begin QA testing immediately after development completion.",
+    "Rahul prepares the demo presentation slides.",
+    "Review and approve the quarterly budget report by management.",
+    "Update all documentation and share it in the central repository."
+  ]
+}
